@@ -19,3 +19,4 @@
 - **Add a picture:** upload the file here first, then use its exact name.
 - **Remove an essay:** delete its `.md` file.
 - **Add a video:** in `index.html`, find `const V=[` and copy one line.
+- **Weekly painting:** it changes by itself every Monday. The list is at the top of `paintings.html`, with instructions.
