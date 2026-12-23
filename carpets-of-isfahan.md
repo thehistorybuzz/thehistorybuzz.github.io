@@ -7,7 +7,7 @@ date: 2026-12-24
 image: carpet.jpg
 image_alt: A Safavid silk carpet with paired medallions, shown in softened colours
 caption: Royal Carpet with Silk and Metal Thread, Isfahan, 1600–1625. Cleveland Museum of Art, CC0. Colours softened, and the worn upper half replaced with a mirror of the lower.
-note: This is a sample, so you can see how an essay looks. Edit it or delete it.
+
 ---
 
 The borders of this website come from a silk carpet made in Isfahan in the first quarter of the seventeenth century. For a long time, carpets like it were filed under the wrong country.
