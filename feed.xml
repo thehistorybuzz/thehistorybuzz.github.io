@@ -1,0 +1,7 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+{% assign essays = site.pages | where: "layout", "essay" | sort: "date" | reverse %}{% assign root = site.url | append: site.baseurl %}<rss version="2.0"><channel><title>The History Buzz</title><link>{{ root }}/</link><description>{{ site.description | xml_escape }}</description>
+{% for e in essays limit: 20 %}<item><title>{{ e.title | xml_escape }}</title><link>{{ root }}{{ e.url }}</link><guid>{{ root }}{{ e.url }}</guid><pubDate>{{ e.date | date_to_rfc822 }}</pubDate><description>{{ e.subtitle | xml_escape }}</description></item>
+{% endfor %}</channel></rss>

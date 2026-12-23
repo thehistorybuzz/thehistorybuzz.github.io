@@ -1,0 +1,47 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Write an essay</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Tiro+Devanagari+Hindi&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="The History Buzz essays" href="feed.xml">
+<style>
+.wr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}label{display:block;margin-bottom:16px;font-size:17px;color:var(--soft)}input,textarea{display:block;width:100%;margin-top:4px;padding:11px 14px;border:1px solid var(--gold);background:#fffdf8;color:var(--ink);font:19px/1.5 "EB Garamond",Georgia,serif;border-radius:0}textarea{min-height:420px;resize:vertical}.pv{background:#fffdf8;border:1px solid var(--line);padding:26px}.pv .body{margin-top:20px;font-size:19px}.pv h1{font-size:38px}code{font:15px ui-monospace,Menlo,monospace;background:var(--sand);padding:1px 5px;overflow-wrap:anywhere}.help{margin:18px 0;color:var(--soft)}ol{padding-left:1.2em}
+@media(max-width:820px){.wr{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div><a class="logo" href="index.html">The History Buzz</a></div></nav>
+<main class="band"><div class="in"><div class="head"><h2>Write an essay</h2><p>For the team. Your draft stays in this browser until you publish it with the team’s GitHub account.</p></div>
+<div class="wr"><form id="f">
+<label>Title<input id="title" autocomplete="off"></label><label>One-line summary<input id="subtitle" autocomplete="off"></label><label>Author<input id="author" list="names"></label><datalist id="names"><option>Shivangi Malviya<option>Ankush<option>Goldy Raj Ekka<option>Vishwajeet</datalist>
+<label>Date<input id="date" type="date"></label><label>Picture file name, if you have uploaded one (such as taj-mahal.jpg)<input id="image" autocomplete="off" autocapitalize="off"></label><label>Picture caption and source<input id="caption" autocomplete="off"></label>
+<label>Essay<textarea id="text" placeholder="Leave an empty line between paragraphs."></textarea></label></form>
+<div><div class="pv"><h1 id="pt">Your title</h1><p class="sub" id="ps"></p><div class="body" id="pb"></div></div>
+<p class="help"><strong>Formatting:</strong> <code>## Heading</code>, <code>*italic*</code>, <code>**bold**</code>, <code>&gt; quotation</code>, <code>[link text](https://address)</code>. For a footnote, write <code>[^1]</code> in the text and <code>[^1]: your note</code> on its own line at the end.</p>
+<ol><li>Copy the essay.</li><li>Open GitHub, paste it into the big box and tap Commit changes.</li><li>It appears on the site in a few minutes.</li></ol>
+<div class="row"><button class="btn" id="cp">1. Copy essay</button><a class="btn o" id="gh" target="_blank" rel="noopener">2. Open GitHub</a></div><p class="help" id="st" role="status"></p></div></div></div></main>
+<script>
+{
+const $=i=>document.getElementById(i),F=['title','subtitle','author','date','image','caption','text'],q=s=>JSON.stringify(s.replace(/\s+/g,' ').trim()),esc=s=>s.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+try{const d=JSON.parse(localStorage.hbDraft||'{}');F.forEach(k=>{if(d[k])$(k).value=d[k]})}catch(e){}
+if(!$('date').value){const n=new Date();$('date').value=[n.getFullYear(),String(n.getMonth()+1).padStart(2,'0'),String(n.getDate()).padStart(2,'0')].join('-')}
+const v=k=>$(k).value.trim(),slug=()=>(v('title').toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,60)||'essay-'+v('date'))+'.md';
+const file=()=>['---','layout: essay','title: '+q(v('title')||'Untitled'),'subtitle: '+q(v('subtitle')),'author: '+q(v('author')||'The History Buzz'),'date: '+v('date'),...(v('image')?['image: '+q(v('image'))]:[]),...(v('caption')?['caption: '+q(v('caption'))]:[]),'---','',$('text').value.trim(),''].join('\n');
+const inl=s=>esc(s).replace(/\[([^\]^]+)\]\((https?:[^)\s]+)\)/g,'<a href="$2">$1</a>').replace(/\[\^(\w+)\]/g,'<sup>$1</sup>').replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>');
+const draw=()=>{$('pt').textContent=v('title')||'Your title';$('ps').textContent=v('subtitle');$('pb').innerHTML=$('text').value.split(/\n\s*\n/).filter(x=>x.trim()).map(x=>{x=x.trim();const h=x.match(/^(#{2,3}) (.*)/);return h?`<h${h[1].length}>${inl(h[2])}</h${h[1].length}>`:x[0]=='>'?`<blockquote>${inl(x.replace(/^> ?/gm,''))}</blockquote>`:`<p>${inl(x)}</p>`}).join('');
+const host=location.hostname,user=host.split('.')[0],first=location.pathname.split('/').filter(Boolean),repo=first.length>1?first[0]:host;$('gh').href=host.endsWith('.github.io')?`https://github.com/${user}/${repo}/new/main?filename=${slug()}`:'https://github.com';
+try{localStorage.hbDraft=JSON.stringify(Object.fromEntries(F.map(k=>[k,$(k).value])))}catch(e){}};
+$('f').oninput=draw;$('f').onsubmit=e=>e.preventDefault();draw();
+$('cp').onclick=()=>{if(!v('title')||!v('text')){$('st').textContent='Add a title and some text first.';return}navigator.clipboard.writeText(file()).then(()=>$('st').textContent='Copied. Save it on GitHub as '+slug(),()=>$('st').textContent='Your browser blocked copying. Select the text and copy it by hand.')};
+}
+</script>
+</body>
+</html>

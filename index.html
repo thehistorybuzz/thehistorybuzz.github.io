@@ -1,0 +1,162 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The History Buzz</title>
+<meta name="description" content="{{ site.description }}">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="The History Buzz"><meta property="og:description" content="{{ site.description }}"><meta property="og:type" content="website">{% if site.url %}<meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/humayun.jpg">{% endif %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Tiro+Devanagari+Hindi&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="The History Buzz essays" href="feed.xml">
+</head>
+<body>
+<style>
+.hero{--b:clamp(40px,7.6vw,104px);border:solid transparent;border-width:calc(var(--b)*1.18) var(--b);border-image:url(carpet.jpg) 190 161/calc(var(--b)*1.18) var(--b) round;background:#f8f2e3 padding-box;background-color:var(--sand);overflow:clip;text-align:center}
+.hero .tx{position:relative;z-index:1;padding:clamp(28px,3.4vw,48px) 14px 0}.hero h1{font-size:clamp(46px,8vw,108px);line-height:.96}.hero p{margin:14px auto 0;max-width:34em;font-size:clamp(19px,1.7vw,22px);line-height:1.42}
+.scene{overflow:hidden;aspect-ratio:1900/1040;margin-top:-13.5%;-webkit-mask:linear-gradient(transparent,#000 30%);mask:linear-gradient(transparent,#000 30%)}.scene img{width:100%;transform-origin:42% 70%;animation:near 40s ease-in-out infinite alternate}@keyframes near{to{transform:scale(1.07)}}
+@media(max-width:760px){.hero .tx{padding-bottom:10px}.scene{height:290px;aspect-ratio:auto;margin-top:-34px}.scene img{width:565px;max-width:none;margin-left:calc(50% - 237px);margin-top:-42px}}
+.cap{text-align:center;margin:14px auto 0;padding:0 18px;font-size:16px;color:var(--soft)}
+</style>
+<nav aria-label="Main"><div><a class="logo" href="#top">The History Buzz</a><a href="#essays">Essays</a><a href="#videos">Videos</a><a class="opt" href="#walks">Walks</a><a class="opt" href="#about">About</a></div></nav>
+<header class="hero" id="top"><div class="tx"><h1>The History Buzz</h1><p>Essays, films and walks on Delhi’s past and the people the chronicles left out, by research scholars from JNU and DU.</p></div>
+<div class="scene"><img src="humayun.jpg" alt="Watercolour of Humayun’s Tomb and its garden, by a Delhi artist, 1820" width="1900" height="1218"></div></header>
+<p class="cap">Humayun’s Tomb, by a Delhi artist, watercolour, 1820</p>
+
+<style>
+.lead1{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px 52px;align-items:center;text-decoration:none}.lead1 img{width:100%;aspect-ratio:4/3;object-fit:cover}.lead1 h3{font-size:clamp(32px,3.7vw,46px);line-height:1.06}.lead1 p{margin-top:14px;font-size:21px;line-height:1.45}.meta{color:var(--soft);font-size:17px!important}
+.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 32px;margin-top:52px}.more a{text-decoration:none}.more img{width:100%;aspect-ratio:3/2;object-fit:cover;margin-bottom:14px}.more p{margin-top:8px}a:hover>h3,a:hover>div>h3{color:var(--rose)}
+.follow{margin-top:52px;padding-top:24px;border-top:1px solid #e2c9bc;display:flex;flex-wrap:wrap;gap:16px 30px;align-items:center;justify-content:space-between}
+@media(max-width:820px){.lead1{grid-template-columns:minmax(0,1fr)}.more{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){.more{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="essays"><div class="in"><div class="head"><h2>Essays</h2><p>Longer reading from the archive, the classroom and the street.</p></div>
+{% assign essays = site.pages | where: "layout", "essay" | sort: "date" | reverse %}{% for e in essays %}{% assign mins = e.content | number_of_words | divided_by: 200 | plus: 1 %}{% if forloop.first %}<a class="lead1" href="{{ e.url | remove_first: '/' }}">{% if e.image %}<img src="{{ e.image }}" alt="{{ e.image_alt | default: '' | escape }}">{% endif %}<div><h3>{{ e.title }}</h3><p>{{ e.subtitle }}</p><p class="meta">{{ e.author }}, {{ e.date | date: "%-d %B %Y" }}. {{ mins }} min read</p>{% if e.note %}<p class="meta">{{ e.note }}</p>{% endif %}</div></a>
+{% if essays.size > 1 %}<div class="more">{% endif %}{% else %}<a href="{{ e.url | remove_first: '/' }}">{% if e.image %}<img src="{{ e.image }}" alt="{{ e.image_alt | default: '' | escape }}" loading="lazy">{% endif %}<h3>{{ e.title }}</h3><p>{{ e.subtitle }}</p><p class="meta">{{ e.author }}, {{ e.date | date: "%-d %B %Y" }}. {{ mins }} min read</p></a>
+{% endif %}{% if forloop.last and essays.size > 1 %}</div>{% endif %}{% endfor %}
+<div class="follow"><p>New essays are announced on our Telegram and Instagram.</p><div class="row"><a class="btn" href="https://t.me/TheHistoryBuzz">Join on Telegram</a><a class="btn o" href="https://www.instagram.com/the_history_buzz">Instagram</a></div></div>
+</div></section>
+
+<style>
+.gal{background:var(--sage)}.gal .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:30px}.gal .head{margin:0}.ctl{display:flex;gap:8px}.ctl button{width:48px;height:48px;border:1px solid var(--ink);background:none;color:var(--ink);font:500 20px/1 "EB Garamond",serif;cursor:pointer;display:grid;place-items:center}.ctl button:hover{background:var(--ink);color:var(--ivory)}.ctl svg{width:15px;height:15px;fill:currentColor}
+#wall{display:flex;gap:30px;overflow-x:auto;scrollbar-width:none;padding:4px max(5vw,18px,calc(50vw - 580px)) 16px;margin-inline:calc(-1*max(5vw,18px))}#wall::-webkit-scrollbar{display:none}#wall figure{flex:none;margin:0;width:min-content}#wall img{height:clamp(250px,34vw,400px);width:auto;max-width:none;padding:clamp(10px,1.2vw,16px);background:#fffdf8;box-shadow:0 0 0 1px var(--gold),0 14px 26px #5b5a4430}#wall figcaption{margin-top:14px;line-height:1.35}#wall strong{font-weight:500;font-size:19px;color:var(--ink)}
+</style>
+<section class="band gal" id="monuments"><div class="in top"><div class="head"><h2>Monuments, as painters saw them</h2><p>Eight landmarks in paintings and prints made between 1796 and 1854.</p></div><div class="ctl"><button id="back" aria-label="Previous pictures">←</button><button id="play" aria-label="Pause"></button><button id="fwd" aria-label="More pictures">→</button></div></div>
+<div id="wall" tabindex="0" role="region" aria-label="Paintings of monuments, scrolls sideways">
+<figure><img src="qutb-minar.jpg" width="632" height="830" alt="Qutb Minar, Delhi, Thomas and William Daniell, aquatint, 1808"><figcaption><strong>Qutb Minar, Delhi</strong><br>Thomas and William Daniell, aquatint, 1808</figcaption></figure>
+<figure><img src="thanjavur.jpg" width="832" height="586" alt="Brihadisvara Temple, Thanjavur, Thomas and William Daniell, aquatint, 1798"><figcaption><strong>Brihadisvara Temple, Thanjavur</strong><br>Thomas and William Daniell, aquatint, 1798</figcaption></figure>
+<figure><img src="jama-masjid.jpg" width="880" height="636" alt="Jama Masjid, Delhi, Thomas Daniell, aquatint, 1797"><figcaption><strong>Jama Masjid, Delhi</strong><br>Thomas Daniell, aquatint, 1797</figcaption></figure>
+<figure><img src="golden-temple.jpg" width="1142" height="774" alt="Golden Temple, Amritsar, William Carpenter, watercolour, 1854" loading=lazy><figcaption><strong>Golden Temple, Amritsar</strong><br>William Carpenter, watercolour, 1854</figcaption></figure>
+<figure><img src="lahore-gate.jpg" width="394" height="698" alt="Lahore Gate, Red Fort, Mazhar Ali Khan, detail, 1846" loading=lazy><figcaption><strong>Lahore Gate, Red Fort</strong><br>Mazhar Ali Khan, detail, 1846</figcaption></figure>
+<figure><img src="taj-mahal.jpg" width="896" height="644" alt="Gateway to the Taj Mahal, Agra, Thomas Daniell, aquatint, 1796" loading=lazy><figcaption><strong>Gateway to the Taj Mahal, Agra</strong><br>Thomas Daniell, aquatint, 1796</figcaption></figure>
+<figure><img src="konark.jpg" width="1008" height="756" alt="Sun Temple, Konark, After James Fergusson, lithograph, 1848" loading=lazy><figcaption><strong>Sun Temple, Konark</strong><br>After James Fergusson, lithograph, 1848</figcaption></figure>
+<figure><img src="ellora.jpg" width="708" height="504" alt="Kailasa, Ellora, Thomas Daniell after James Wales, 1803" loading=lazy><figcaption><strong>Kailasa, Ellora</strong><br>Thomas Daniell after James Wales, 1803</figcaption></figure>
+</div></section>
+
+<style>
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-bottom:44px}.feat a,.strip a{text-decoration:none}.feat img{width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:12px;filter:saturate(.72) contrast(.94)}.strip img{filter:saturate(.78) contrast(.95)}.feat img,.strip img{transition:filter .4s}.feat a:hover img,.strip a:hover img{filter:none}.feat p{color:var(--soft);margin-top:4px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}.tools button{min-height:44px;padding:0 17px;border:1px solid var(--gold);background:none;color:var(--ink);font:500 17px "EB Garamond",serif;cursor:pointer}.tools button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
+#q{flex:1 1 220px;min-height:46px;border:1px solid var(--gold);padding:0 16px;font:400 18px "EB Garamond",serif;background:#fffdf8;color:inherit;border-radius:0}#q::placeholder{color:var(--soft);opacity:1}.pl{min-height:34px;color:var(--soft);margin-bottom:8px;max-width:none}.pl a{color:var(--rose)}
+#list{list-style:none;margin:0 0 26px;padding:0;columns:2;column-gap:52px}#list li{break-inside:avoid}#list a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:12px 0;border-top:1px solid var(--line);text-decoration:none;line-height:1.35}#list span{color:var(--soft)}#list a:hover b{color:var(--rose)}#list b{font-weight:500}#more[hidden]{display:none}
+.strip{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;scrollbar-color:var(--gold) transparent}.strip a{flex:0 0 clamp(160px,15.2%,190px);scroll-snap-align:start;line-height:1.3}.strip img{width:100%;aspect-ratio:9/16;object-fit:cover;margin-bottom:10px}.sub2{margin:64px 0 24px;font-size:36px}
+@media(max-width:820px){#list{columns:1}.feat{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="videos"><div class="in"><div class="head"><h2>Films</h2><p>History, exams or PhD life: pick what you came for.</p></div>
+<div class="feat">
+<a href="https://www.youtube.com/watch?v=R8mHEuFCJek"><img src="16-cities.jpg" alt="Thumbnail: History of Delhi, one capital, sixteen cities" loading="lazy" width="798" height="448"><h3>16 Cities of Delhi</h3><p>The many capitals under today’s one. 16 min</p></a>
+<a href="https://www.youtube.com/watch?v=hkqmk0j9DfM"><img src="man-singh.jpg" alt="Thumbnail: Raja Man Singh and the Kachhwaha Rajputs" loading="lazy" width="798" height="448"><h3>Man Singh and the Kachhwahas</h3><p>History Unplugged, episode 1. 24 min</p></a>
+<a href="https://www.youtube.com/watch?v=7aTAmPnPOYg"><img src="research-areas.jpg" alt="Thumbnail: New research areas in history" loading="lazy" width="798" height="448"><h3>New research trends in history</h3><p>For anyone choosing a topic. 24 min</p></a>
+</div>
+<div class="tools" id="cats"></div><div class="tools"><input id="q" type="search" placeholder="Search titles, such as Delhi or JRF" aria-label="Search videos"></div>
+<p class="pl" id="pl" aria-live="polite"></p><ul id="list"></ul><button class="btn o" id="more">Show all</button>
+<h3 class="sub2">History in a minute</h3><div class="strip" tabindex="0" aria-label="Shorts">
+<a href="https://www.youtube.com/shorts/4gl_Fm8lxNM"><img src="lost-capitals.jpg" alt="A domed tomb in Delhi" loading="lazy" width="335" height="598">Delhi’s 16 lost capitals</a>
+<a href="https://www.youtube.com/shorts/iUtgajU4JEg"><img src="delhi-1847.jpg" alt="Sketch of Ghiyasuddin Tughluq’s tomb" loading="lazy" width="335" height="598">Delhi in 1847 | दिल्ली 1847 में</a>
+<a href="https://www.youtube.com/shorts/5wFYoXIt6wc"><img src="mehrauli.jpg" alt="Mehrauli from above" loading="lazy" width="335" height="598">Mehrauli in the 1960s</a>
+<a href="https://www.youtube.com/shorts/77HIw8tTy6M"><img src="khalji.jpg" alt="The presenter among old stone walls" loading="lazy" width="335" height="598">Alauddin Khalji, the ‘Sikandar-i-Sani’</a>
+<a href="https://www.youtube.com/shorts/eypYC4ZLGJM"><img src="new-delhi-1931.jpg" alt="The presenter in front of bookshelves" loading="lazy" width="335" height="598">New Delhi as a miniature, 1931</a>
+<a href="https://www.youtube.com/shorts/AGQZI9yE-0A"><img src="lohravat.jpg" alt="The presenter in front of bookshelves" loading="lazy" width="335" height="598">Lohravat, a lost village</a>
+</div></div></section>
+
+<style>
+.walks{background:var(--sky)}.wk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}.wk img{width:100%;aspect-ratio:1;object-fit:cover;margin-bottom:18px}.wk h3{font-size:clamp(27px,2.7vw,34px);line-height:1.12;margin:4px 0 8px}.wk ul{margin:16px 0 0;padding-left:1.1em}.wk li{padding-bottom:5px;line-height:1.4}.wk li::marker{color:var(--gold)}
+@media(max-width:760px){.wk{grid-template-columns:minmax(0,1fr)}}
+.about{background:var(--blush)}.about .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:36px 60px;align-items:center}.about img{width:100%;padding:12px;background:#fffdf8;box-shadow:0 0 0 1px var(--gold)}.about h2{margin-bottom:16px}.about dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px;margin:26px 0 0}.about dt{font:600 24px/1.15 "Cormorant Garamond",serif}.about dd{margin:3px 0 0;line-height:1.35;color:var(--soft)}
+@media(max-width:820px){.about .in{grid-template-columns:minmax(0,1fr)}}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px 60px;align-items:center}.contact p{margin-top:10px}.lk a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;padding:13px 0;border-top:1px solid var(--line);text-decoration:none}.lk a:last-child{border-bottom:1px solid var(--line)}.lk a:hover{color:var(--rose)}.lk span{color:var(--soft)}
+@media(max-width:760px){.contact{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band walks" id="walks"><div class="in"><div class="head"><h2>Heritage walks</h2><p>Mornings at Delhi’s monuments, led by the scholars who study them.</p></div><div class="wk">
+<article><img src="humayun.jpg" alt="Humayun’s Tomb in a watercolour of 1820" loading="lazy" style="object-position:38% 100%"><p>Walk 2, Humayun’s Tomb, 20 December 2026</p><h3>Jannat-e-Jahān: Gardens, Architecture and the Making of a Mughal Necropolis</h3><p>Led by Shivangi and Vishwajeet</p>
+<ul><li>The life and afterlife of Emperor Humayun</li><li>Politics, faith and geography of a sacred landscape</li><li>Bringing paradise to earth: Bāgh-i-Hasht-Bihisht</li><li>Beyond the emperor’s tomb: a Mughal necropolis</li><li>Pardah ke Pār: women, power and patronage</li></ul></article>
+<article><img src="qutb-minar.jpg" alt="Qutb Minar in an aquatint of 1808" loading="lazy" style="object-position:50% 55%"><p>Walk 1, Qutb Complex, 22 November 2026</p><h3>Delhi between the Tomars and the Sultanate</h3><p>Led by Ankush and Vishwajeet</p>
+<ul><li>Migration and a new kingdom: the Tomars in Delhi</li><li>From slave to sultan: Iltutmish and the Delhi Sultanate</li><li>The beginning of Islamic architecture in India</li><li>From Islamic to Indo-Islamic architecture</li><li>Qutb Minar from the twelfth century to today</li></ul></article></div>
+<div class="follow" style="border-color:#c3d2d4"><p>Dates and registration links for the next walk go out on Telegram first.</p><a class="btn" href="https://t.me/TheHistoryBuzz">Hear about the next walk</a></div></div></section>
+
+<section class="band about" id="about"><div class="in"><img src="team.jpg" alt="Three members of The History Buzz team smiling at the camera" width="1010" height="408" loading="lazy">
+<div><h2>Who we are</h2><p>A public history platform run by researchers and students from Jawaharlal Nehru University and the University of Delhi. We began on YouTube in June 2025, where our films and shorts have been watched more than 5.9 lakh times.</p>
+<dl><div><dt>Shivangi Malviya</dt><dd>PhD scholar, JNU</dd></div><div><dt>Ankush</dt><dd>PhD scholar, Centre for Historical Studies, JNU</dd></div><div><dt>Goldy Raj Ekka</dt><dd>MA, JNU; PhD scholar, PRSU Raipur</dd></div><div><dt>Vishwajeet</dt><dd>PhD scholar, School of Arts and Aesthetics, JNU</dd></div></dl></div></div></section>
+
+<section class="band" id="contact"><div class="in contact"><div><h2>Write to us</h2><p>Questions, book discussions, collaborations, or an essay you would like to publish here.</p></div>
+<div class="lk"><a href="mailto:thehistorybuzz1@gmail.com">Email<span>thehistorybuzz1@gmail.com</span></a><a href="https://www.youtube.com/@TheHistoryBuzz-c6o?sub_confirmation=1">YouTube<span>@TheHistoryBuzz-c6o</span></a><a href="https://www.instagram.com/the_history_buzz">Instagram<span>@the_history_buzz</span></a><a href="https://t.me/TheHistoryBuzz">Telegram<span>t.me/TheHistoryBuzz</span></a></div></div></section>
+<div class="rug" role="presentation"></div>
+<footer><div class="in"><span>© 2026 The History Buzz, Delhi</span><a href="feed.xml">RSS feed</a><a href="write.html">Write an essay (team)</a>
+<details><summary>Picture credits</summary><ul><li>Carpet: Royal Carpet with Silk and Metal Thread, Isfahan, 1600–1625, <a href="https://www.clevelandart.org/art/1926.533">Cleveland Museum of Art</a>, CC0. Colours softened; the worn upper half is a mirror of the lower.</li><li>Paintings and prints: public domain, from <a href="https://commons.wikimedia.org/wiki/Category:Oriental_Scenery">Wikimedia Commons</a>, including scans from the British Library and the Yale Center for British Art. Colours softened and margins cropped.</li></ul></details></div></footer>
+
+<script>
+{
+// To add a film: copy a line and change the YouTube id, title, length and category.
+const V=[
+['ENxCGt9YvxE','जो भी मैं कहना चाहूँ | PhD life in JNU, changed my topic','11:18','phd'],
+['1nHGnnCXISQ','Are the JNU PhD interview dates (NET category) out?','2:18','phd'],
+['R8mHEuFCJek','16 Cities of Delhi | दिल्ली के 16 शहर','16:12','history'],
+['-ZFVfps48RI','Navigating Disability in an Ableist World, part 1 | Dr Shatarupa Bhattacharya','34:45','books'],
+['wAXRVyQmHZ0','The Coveted Mount, part 1 | Dr Pratyay Nath, Prof Ranabir Chakravarti','1:00:43','books'],
+['4ZeXG2B2HYI','The Coveted Mount, part 2: Q&A | with Harbans Mukhia','42:36','books'],
+['bNLesKRhuag','Is the JNU PhD notification out? Prospectus and seat matrix','4:41','phd'],
+['vf0ATAuStBo','1.5 years into my PhD at JNU: was it worth it?','7:32','phd'],
+['ceNl3fgTqlQ','Top 10 Indian universities where a PhD is almost free','12:26','phd'],
+['okru6oa1Ejc','UGC-NET history: questions from each period, PYQ analysis','12:31','net'],
+['L97hyFAFhdI','How I cleared JRF in Political Science in the first attempt | Nikhil Katyayan','12:32','net'],
+['wGF2PEWWOqo','A research proposal that definitely works out | Noyonika','13:00','phd'],
+['7aTAmPnPOYg','Stop doing old topics! New research trends in history','24:27','phd'],
+['hkqmk0j9DfM','Kachhwaha Rajputon ka Itihas aur Man Singh ki Kabul Vijay','23:36','history'],
+['b-WrdDCV3kk','Clear JRF with a high score','12:38','net'],
+['ySDPImR4GxA','The NTA UGC-NET history issue, explained','5:15','net'],
+['FJModxNpNs0','How much we spend as JRF-PhD scholars in JNU | Ankush and Shivangi','7:06','phd'],
+['SZLxki-RhnI','One-month strategy for CUET-PG Political Science | Aritra Maitra','11:27','cuet'],
+['3_qsLtCtDjQ','How to crack CUET-PG History in 30 days','11:04','cuet'],
+['KJ2ex0lXoZU','One year into a PhD in JNU: is UPSC possible alongside?','10:27','phd'],
+['wv8mTwT71Ok','How I cleared CUET-PG in three months and got into JNU | Goldy','5:58','cuet'],
+['iy6-SDDNtMY','Topics to revise before UGC-NET History, Paper 2 | Shivangi','10:49','net'],
+['q6okNZZNyXg','10 topics for 150 marks in UGC-NET History | Ankush','15:19','net'],
+['VQyBhsJ2TRQ','What score gets you into JNU? CUET-PG cut-off analysis | Goldy','9:26','cuet'],
+['5iSRqMuO7a0','My CUET-PG journey, result and rank | Goldy','6:09','cuet'],
+['vLbJuPtdvQA','JRF toppers’ last-minute tips: Sociology | Namrata, Akansha, Tanmay','9:50','net'],
+['gRWjnAd8c2U','How much does a NET-JRF PhD scholar get? | Goldy','6:43','net'],
+['0fG_VvlFFSQ','The most effective study plan for UGC-NET | Goldy','8:56','net']];
+const C=[['all','All'],['history','History'],['books','Book discussions'],['net','NET-JRF'],['cuet','CUET-PG'],['phd','PhD and research']];
+const P={history:[['PLJvz3JzHBDDvTkWOX9Us7mqn0KVKyVyVe','Desh, Dharohar, Dastan'],['PLJvz3JzHBDDvRiuaNwkDv3Re3cFIYodXt','Itihas pe Charcha'],['PLJvz3JzHBDDvhf0u9W2C0R0Ky9VbiSwwC','History Current Affairs 2025']],net:[['PLJvz3JzHBDDvCeHzLe3vDbaWJmKBCpWSB','NET-JRF guidance']],cuet:[['PLJvz3JzHBDDvTCEmMQHvyqdktIkAMzxSC','CUET-PG guidance']],phd:[['PLJvz3JzHBDDuTJw9FiDdv47nBOIseUeyW','PhD guidance in India'],['PLJvz3JzHBDDta_gzB9fdPGdQp200o5ZHW','Research proposal guidance']]};
+const $=i=>document.getElementById(i),Y='https://www.youtube.com/';let cat='all',all=false;
+const draw=()=>{const q=$('q').value.trim().toLowerCase(),r=V.filter(v=>(cat=='all'||v[3]==cat)&&v[1].toLowerCase().includes(q)),n=all||r.length<14?r.length:10;
+$('cats').innerHTML=C.map(c=>`<button data-c="${c[0]}" aria-pressed="${c[0]==cat}">${c[1]}</button>`).join('');
+$('more').hidden=n==r.length;$('more').textContent=`Show all ${r.length}`;
+$('list').innerHTML=r.slice(0,n).map(v=>`<li><a href="${Y}watch?v=${v[0]}"><b>${v[1]}</b><span>${v[2]}</span></a></li>`).join('');
+$('pl').innerHTML=!r.length?`Nothing matches that here. <a href="${Y}@TheHistoryBuzz-c6o/videos">See every video on YouTube</a>`:P[cat]?'Full playlists: '+P[cat].map(p=>`<a href="${Y}playlist?list=${p[0]}">${p[1]}</a>`).join(', '):`A selection. <a href="${Y}@TheHistoryBuzz-c6o/videos">See every video on YouTube</a>`};
+$('cats').onclick=e=>{const c=e.target.dataset.c;if(c){cat=c;draw();document.querySelector(`[data-c=${c}]`).focus()}};
+$('q').oninput=draw;$('more').onclick=()=>{all=true;draw();$('list').children[10]?.firstChild.focus()};draw();
+// The picture wall drifts slowly, waits when touched, and can be paused.
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,k=$('wall');let on=!calm,pos=0,dir=1,hold=performance.now()+1500,last=0,seen=false;
+const icon=()=>{$('play').innerHTML=`<svg viewBox="0 0 18 18" aria-hidden="true"><path d="${on?'M4 2h3v14H4zM11 2h3v14h-3z':'M4 1l12 8-12 8z'}"/></svg>`;$('play').setAttribute('aria-label',on?'Pause the moving pictures':'Move the pictures')},wait=ms=>{hold=performance.now()+ms},step=n=>{wait(6000);k.scrollBy({left:n*k.clientWidth*.6,behavior:calm?'auto':'smooth'})};
+const tick=t=>{const dt=Math.min(50,t-last);last=t;if(on&&seen&&t>hold){if(Math.abs(k.scrollLeft-pos)>2)pos=k.scrollLeft;pos+=dir*dt*.022;const m=k.scrollWidth-k.clientWidth;if(pos>=m||pos<=0){pos=Math.max(0,Math.min(m,pos));dir=pos>0?-1:1;wait(2500)}k.scrollLeft=pos}requestAnimationFrame(tick)};
+$('back').onclick=()=>step(-1);$('fwd').onclick=()=>step(1);$('play').onclick=()=>{on=!on;hold=0;icon()};icon();
+for(const e of['wheel','touchstart','touchmove','keydown','pointerdown'])k.addEventListener(e,()=>wait(5000),{passive:true});
+if('IntersectionObserver'in window){const v=new IntersectionObserver(e=>{seen=e[0].isIntersecting});v.observe(k)}else seen=true;
+requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+---
+published: false
+---
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: 'en' }}">
+<head>
+<meta charset="utf-8">
+<title>{{ page.title | escape }} | The History Buzz</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="{{ page.subtitle | escape }}">
+<meta property="og:type" content="article"><meta property="og:title" content="{{ page.title | escape }}"><meta property="og:description" content="{{ page.subtitle | escape }}">{% if page.image and site.url %}<meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/{{ page.image }}">{% endif %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Tiro+Devanagari+Hindi&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="The History Buzz essays" href="feed.xml">
+</head>
+<body>
+<nav aria-label="Main"><div><a class="logo" href="index.html">The History Buzz</a><a href="index.html#essays">Essays</a><a class="opt" href="index.html#videos">Videos</a><a class="opt" href="index.html#walks">Walks</a><a class="opt" href="index.html#about">About</a></div></nav>
+<div class="rug" role="presentation"></div>
+<main class="essay">
+<article>
+<header><h1>{{ page.title }}</h1>{% if page.subtitle %}<p class="sub">{{ page.subtitle }}</p>{% endif %}
+{% assign words = content | strip_html | number_of_words %}<p class="by">{{ page.author }}{% if page.date %}, {{ page.date | date: "%-d %B %Y" }}{% endif %}. {{ words | divided_by: 200 | plus: 1 }} minute read</p>
+{% if page.note %}<p class="note">{{ page.note }}</p>{% endif %}</header>
+{% if page.image %}<figure class="lead"><img src="{{ page.image }}" alt="{{ page.image_alt | default: page.title | escape }}">{% if page.caption %}<figcaption>{{ page.caption }}</figcaption>{% endif %}</figure>{% endif %}
+<div class="body">
+{{ content }}
+</div>
+</article>
+<div class="share"><div class="row"><button class="btn" id="copy">Copy link</button><a class="btn o" id="wa" href="https://wa.me/">Share on WhatsApp</a><a class="btn o" href="index.html#essays">All essays</a></div></div>
+</main>
+<footer><div class="in"><span>© The History Buzz, Delhi</span><a href="feed.xml">RSS feed</a></div></footer>
+<script>
+{
+const b=document.getElementById('copy');document.getElementById('wa').href='https://wa.me/?text='+encodeURIComponent(document.querySelector('h1').textContent+' '+location.href);
+b.onclick=()=>navigator.clipboard.writeText(location.href).then(()=>b.textContent='Link copied',()=>b.textContent=location.href);
+}
+</script>
+</body>
+</html>

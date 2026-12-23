@@ -1,0 +1,19 @@
+/* The History Buzz: soft pastels, one classic serif family, two Safavid carpets. */
+:root{color-scheme:light;--ivory:#fcf7ee;--blush:#f5e3da;--sage:#e4e9da;--sky:#e1eaeb;--sand:#f3e8d5;--ink:#3a2a2b;--soft:#6d5853;--rose:#8c4c42;--gold:#bf9d5c;--line:#e0cfb2}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--ivory);color:var(--ink);font:19px/1.6 "EB Garamond","Tiro Devanagari Hindi",Georgia,serif;overflow-x:clip}
+h1,h2,h3,.logo{font-family:"Cormorant Garamond","Tiro Devanagari Hindi",Georgia,serif;font-weight:600;margin:0;line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(36px,4.6vw,54px)}h3{font-size:25px;line-height:1.18}p{margin:0;max-width:64ch}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}img{max-width:100%;height:auto;display:block}
+.band{padding:clamp(56px,7vw,100px) max(5vw,18px)}.in{max-width:1160px;margin:auto}.head{max-width:62ch;margin-bottom:36px}.head p{margin-top:8px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1px solid var(--ink);background:var(--ink);color:var(--ivory);font:500 18px "EB Garamond",Georgia,serif;text-decoration:none;cursor:pointer;transition:background .25s,color .25s}.btn:hover{background:var(--rose);border-color:var(--rose);color:#fff}.btn.o{background:none;color:var(--ink)}.btn.o:hover{background:var(--ink);color:var(--ivory)}
+.row{display:flex;flex-wrap:wrap;gap:14px}:focus-visible{outline:2px solid #3b6f8f;outline-offset:3px}
+nav{position:sticky;top:0;z-index:5;background:var(--ivory);border-bottom:1px solid var(--line);padding:4px max(4vw,18px)}nav div{display:flex;align-items:center;gap:26px;max-width:1240px;margin:auto}nav a{display:flex;align-items:center;min-height:48px;text-decoration:none;white-space:nowrap}nav a:hover{color:var(--rose)}nav .logo{font-size:27px;margin-right:auto}
+@media(max-width:620px){nav .opt{display:none}nav div{gap:18px}nav .logo{font-size:24px}}
+.rug{height:clamp(54px,7vw,92px);background:url(carpet.jpg) 50% 100%/clamp(420px,56vw,760px) auto repeat-x}
+footer{padding:30px max(5vw,18px) 44px;font-size:17px;color:var(--soft)}footer .in{display:flex;flex-wrap:wrap;gap:8px 30px}footer .in>:first-child{margin-right:auto}footer details{flex-basis:100%;margin-top:10px}summary{cursor:pointer;min-height:44px;display:flex;align-items:center}footer li{margin-bottom:6px}
+/* essay pages */
+.essay{padding:clamp(40px,6vw,84px) max(5vw,18px) 40px}.essay header{max-width:820px;margin:auto;text-align:center}.essay h1{font-size:clamp(40px,6.2vw,72px);line-height:1.02}.essay .sub{margin:16px auto 0;font-size:clamp(20px,2.2vw,24px);line-height:1.4;font-style:italic;color:var(--soft)}.by{margin:20px auto 0;color:var(--soft)}.essay .note{margin:20px auto 0;padding:10px 18px;background:var(--blush);font-size:17px;max-width:46ch}
+.lead{max-width:1000px;margin:36px auto 0}.lead img{max-height:82vh;width:auto;margin:auto}figcaption{margin-top:8px;font-size:16px;color:var(--soft)}.lead figcaption{text-align:center;text-wrap:balance}
+.body{max-width:660px;margin:40px auto 0;font-size:21px;line-height:1.65}.body>*{margin:0 0 1.1em;max-width:none}.body>p:first-child::first-letter{float:left;font:600 82px/.74 "Cormorant Garamond",Georgia,serif;padding:8px 10px 0 0;color:var(--rose)}.body h2{font-size:34px;margin:1.5em 0 .5em}.body h3{font-size:27px;margin:1.4em 0 .4em}.body blockquote{margin-inline:0;padding:4px 0 4px 26px;border-left:1px solid var(--gold);font-style:italic}.body a{color:var(--rose)}.body .footnotes{font-size:17px;border-top:1px solid var(--line);padding-top:14px}.body table{display:block;overflow-x:auto}
+.share{max-width:660px;margin:44px auto 0;padding-top:22px;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
