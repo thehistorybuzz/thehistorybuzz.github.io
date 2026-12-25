@@ -2,4 +2,4 @@ title: The History Buzz
 description: Essays, videos and heritage walks by research scholars from JNU.
 layouts_dir: .
 timezone: Asia/Kolkata
-exclude: [README.md]
+exclude: [README.md, paintings.html]
