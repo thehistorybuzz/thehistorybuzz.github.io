@@ -19,3 +19,4 @@
 - **Add a picture:** upload the file here first, then use its exact name.
 - **Remove an essay:** delete its `.md` file.
 - **Add a video:** in `index.html`, find `const V=[` and copy one line.
+- **On this day:** the entries are in `today.txt`, one line for each date, with instructions at the top.

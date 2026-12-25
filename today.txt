@@ -1,0 +1,361 @@
+# THE HISTORY BUZZ: ON THIS DAY
+# One line for each day:   month-day | year | what happened | Wikipedia article for "Read more"
+# To change an entry, edit its line. To add a second entry for a day, add another line: they take turns, year by year.
+# A day with no line shows the last entry before it, with its own date. Keep the | marks.
+01-01 | 1818 | At Koregaon, a small Company force that included many Mahar soldiers held off the Peshwa’s much larger army. The site later became a place of Dalit remembrance. | Battle of Koregaon
+01-02 | 1757 | Robert Clive retook Calcutta from Siraj ud-Daulah’s garrison. The Battle of Plassey followed within six months. | Siraj ud-Daulah
+01-03 | 1831 | Savitribai Phule was born at Naigaon. With Jyotirao Phule she opened schools for girls in Pune and taught in them herself. | Savitribai Phule
+01-04 | 1906 | The Prince of Wales, later George V, laid the foundation stone of the Victoria Memorial in Calcutta. | Victoria Memorial, Kolkata
+01-05 | 1592 | Prince Khurram was born in Lahore. He ruled the Mughal empire as Shah Jahan. | Shah Jahan
+01-06 | 1885 | Bharatendu Harishchandra, often called the father of modern Hindi literature, died in Banaras aged 34. | Bharatendu Harishchandra
+01-07 | 1935 | The National Institute of Sciences of India, now the Indian National Science Academy, was inaugurated in Calcutta. | Indian National Science Academy
+01-08 | 1884 | Keshub Chandra Sen, the Brahmo Samaj reformer, died in Calcutta. | Keshub Chandra Sen
+01-09 | 1915 | M. K. Gandhi landed in Bombay after two decades in South Africa. | Pravasi Bharatiya Divas
+01-10 | 1966 | India and Pakistan signed the Tashkent Declaration, settling the war of 1965. | Tashkent Declaration
+01-11 | 1966 | Prime Minister Lal Bahadur Shastri died in Tashkent, hours after signing the peace agreement with Pakistan. | Lal Bahadur Shastri
+01-12 | 1934 | Surya Sen, the schoolteacher who led the Chittagong armoury raid, was hanged by the British. | Surya Sen
+01-13 | 1948 | Gandhi began his last fast, in Delhi, asking for peace between communities after Partition. | Mahatma Gandhi
+01-14 | 1761 | Ahmad Shah Abdali defeated the Marathas in the Third Battle of Panipat. | Third Battle of Panipat
+01-15 | 1949 | K. M. Cariappa became the first Indian Commander-in-Chief of the Indian Army. The day is now Army Day. | K. M. Cariappa
+01-16 | 1901 | Mahadev Govind Ranade died: a judge, a reformer, and a historian of Maratha power. | Mahadev Govind Ranade
+01-17 | 1941 | Subhas Chandra Bose slipped out of house arrest in Calcutta in disguise, on a journey that ended in Berlin. | Subhas Chandra Bose
+01-18 | 1947 | K. L. Saigal, one of Hindi cinema’s first singing stars, died in Jalandhar. | K. L. Saigal
+01-19 | 1597 | Maharana Pratap of Mewar died at Chavand, having recovered much of the land he had lost to the Mughals. | Maharana Pratap
+01-20 | 1817 | The Hindu College opened in Calcutta. It later became Presidency College. | Presidency University, Kolkata
+01-21 | 1972 | Manipur, Meghalaya and Tripura became full states of the Indian Union. | North-Eastern Areas (Reorganisation) Act, 1971
+01-22 | 1666 | Shah Jahan died in Agra Fort, where Aurangzeb had kept him confined for almost eight years. | Shah Jahan
+01-23 | 1897 | Subhas Chandra Bose was born in Cuttack. | Subhas Chandra Bose
+01-24 | 1950 | The Constituent Assembly adopted Jana Gana Mana as the national anthem, and its members signed the Constitution. | Jana Gana Mana
+01-25 | 1950 | The Election Commission of India was set up, a day before the Republic. | Election Commission of India
+01-26 | 1950 | The Constitution of India came into force. The date recalled the Purna Swaraj pledge of 1930. | Republic Day (India)
+01-27 | 1556 | Humayun died in Delhi, days after falling on the stairs of his library. | Humayun
+01-28 | 1865 | Lala Lajpat Rai was born at Dhudike in Punjab. | Lala Lajpat Rai
+01-29 | 1780 | James Augustus Hicky published the first issue of his Bengal Gazette, India’s first printed newspaper. | Hicky's Bengal Gazette
+01-30 | 1948 | Mahatma Gandhi was assassinated in Delhi on his way to evening prayers. | Assassination of Mahatma Gandhi
+01-31 | 1561 | Bairam Khan, who had governed for the young Akbar, was killed at Patan in Gujarat on his way to Mecca. | Bairam Khan
+02-01 | 1977 | The Indian Coast Guard began work as an interim force. | Indian Coast Guard
+02-02 | 1835 | Thomas Macaulay wrote his Minute on Education, arguing for teaching in English over Sanskrit and Arabic. | Thomas Babington Macaulay
+02-03 | 1925 | India’s first electric train ran in Bombay, from Victoria Terminus to Kurla. | Rail transport in India
+02-04 | 1922 | At Chauri Chaura, a crowd set fire to a police station after police fired on protesters. Gandhi then called off Non-Cooperation. | Chauri Chaura incident
+02-05 | 1762 | Ahmad Shah Abdali’s army killed thousands of Sikhs in what is remembered as the Vadda Ghalughara. | Vadda Ghalughara
+02-06 | 1931 | Motilal Nehru, who led the drafting of the Nehru Report, died in Lucknow. | Motilal Nehru
+02-07 | 1856 | The East India Company annexed Awadh and removed Wajid Ali Shah from the throne. | Wajid Ali Shah
+02-08 | 1897 | Zakir Husain was born in Hyderabad. He helped found Jamia Millia Islamia and became President of India. | Zakir Husain (politician)
+02-09 | 1951 | Counting began for the first census of independent India. | 1951 census of India
+02-10 | 1846 | The Company defeated the Sikh army at Sobraon, deciding the First Anglo-Sikh War. | Battle of Sobraon
+02-11 | 1933 | Gandhi’s weekly Harijan, written against untouchability, published its first issue. | Harijan (magazine)
+02-12 | 1794 | Mahadji Shinde, who had rebuilt Maratha power in the north after Panipat, died near Pune. | Mahadaji Shinde
+02-13 | 1931 | New Delhi was formally inaugurated as the capital of British India. | New Delhi
+02-14 | 1556 | Akbar was enthroned at Kalanaur in Punjab, aged 13. | Akbar
+02-15 | 1869 | The poet Mirza Ghalib died in Ballimaran, Delhi. His letters are among the best records of the city after 1857. | Ghalib
+02-16 | 1944 | Dadasaheb Phalke, who made India’s first full-length feature film, died in Nashik. | Dadasaheb Phalke
+02-17 | 1883 | Vasudev Balwant Phadke, who had led an armed revolt in the Deccan, died a prisoner in Aden. | Vasudev Balwant Phadke
+02-18 | 1946 | Sailors of the Royal Indian Navy began a mutiny in Bombay that spread to ships and shore stations across the country. | Royal Indian Navy mutiny
+02-19 | 1630 | Shivaji was born at Shivneri fort. | Shivaji
+02-20 | 1947 | Clement Attlee announced that Britain would leave India no later than June 1948. | Mountbatten Plan
+02-21 | 1952 | Police in Dhaka shot students demanding recognition for Bangla. The date is now International Mother Language Day. | Bengali language movement
+02-22 | 1944 | Kasturba Gandhi died in detention at the Aga Khan Palace in Pune. | Kasturba Gandhi
+02-23 | 1969 | The actor Madhubala died in Bombay aged 36. | Madhubala
+02-24 | 1739 | Nadir Shah of Iran defeated the Mughal emperor Muhammad Shah at Karnal. | Battle of Karnal
+02-25 | 1988 | India tested the Prithvi missile for the first time. | Prithvi (missile)
+02-26 | 1857 | Soldiers of the 19th Bengal Native Infantry at Berhampore refused the new cartridges, weeks before the wider revolt. | Indian Rebellion of 1857
+02-27 | 1931 | Chandra Shekhar Azad died in a gunfight with police in Allahabad’s Alfred Park. | Chandra Shekhar Azad
+02-28 | 1928 | C. V. Raman and K. S. Krishnan observed the scattering of light now called the Raman effect. | Raman scattering
+02-29 | 1904 | Rukmini Devi Arundale was born in Madurai. She founded Kalakshetra and reshaped Bharatanatyam. | Rukmini Devi Arundale
+03-02 | 1949 | Sarojini Naidu, poet and the first woman governor of an Indian state, died in Lucknow. | Sarojini Naidu
+03-03 | 1707 | Aurangzeb died in the Deccan after ruling for almost half a century. | Aurangzeb
+03-04 | 1961 | INS Vikrant, India’s first aircraft carrier, was commissioned in Belfast. | INS Vikrant (1961)
+03-05 | 1931 | Gandhi and the Viceroy, Lord Irwin, signed a pact that suspended Civil Disobedience. | Gandhi–Irwin Pact
+03-06 | 1775 | Raghunath Rao signed the Treaty of Surat with the Company, opening the way to the First Anglo-Maratha War. | Treaty of Surat
+03-07 | 1961 | Govind Ballabh Pant, first Chief Minister of Uttar Pradesh and a campaigner for Hindi, died in Delhi. | Govind Ballabh Pant
+03-08 | 1921 | The poet and lyricist Sahir Ludhianvi was born in Ludhiana. | Sahir Ludhianvi
+03-09 | 1846 | The Treaty of Lahore ended the First Anglo-Sikh War and stripped the Sikh kingdom of land and revenue. | Treaty of Lahore
+03-10 | 1897 | Savitribai Phule died in Pune of plague, which she caught while caring for patients. | Savitribai Phule
+03-11 | 1689 | Sambhaji, the second Maratha ruler, was executed on Aurangzeb’s orders. | Sambhaji
+03-12 | 1930 | Gandhi set out from Sabarmati with 78 companions to break the salt law at Dandi. | Salt March
+03-13 | 1940 | Udham Singh shot Michael O’Dwyer in London. O’Dwyer had governed Punjab at the time of Jallianwala Bagh. | Udham Singh
+03-14 | 1931 | Alam Ara, India’s first talkie, opened at the Majestic cinema in Bombay. | Alam Ara
+03-15 | 1934 | Kanshi Ram, founder of the Bahujan Samaj Party, was born in Punjab. | Kanshi Ram
+03-16 | 1527 | Babur defeated Rana Sanga of Mewar at Khanwa. | Battle of Khanwa
+03-18 | 1922 | Gandhi was sentenced to six years in prison for sedition. He told the judge it was his duty to preach disaffection. | Mahatma Gandhi
+03-19 | 1972 | India and Bangladesh signed a treaty of friendship in Dhaka. | Indo-Bangladeshi Treaty of Friendship, Cooperation and Peace
+03-20 | 1927 | B. R. Ambedkar led thousands of Dalits to drink from the public tank at Mahad. | Mahad Satyagraha
+03-21 | 1977 | The Emergency was withdrawn after 21 months. | The Emergency (India)
+03-22 | 1739 | Nadir Shah ordered a massacre in Delhi. His soldiers killed thousands of people in a single day. | Nader Shah's invasion of India
+03-23 | 1931 | Bhagat Singh, Rajguru and Sukhdev were hanged in Lahore jail. | Bhagat Singh
+03-24 | 1946 | The Cabinet Mission reached Delhi to discuss the transfer of power. | 1946 Cabinet Mission to India
+03-25 | 1931 | The editor Ganesh Shankar Vidyarthi was killed in Kanpur while trying to save people during a riot. | Ganesh Shankar Vidyarthi
+03-26 | 1974 | Women of Reni village, led by Gaura Devi, held on to their trees and turned loggers away. | Chipko movement
+03-27 | 1898 | Sir Syed Ahmad Khan, founder of the college that became Aligarh Muslim University, died. He had also written a pioneering study of Delhi’s monuments. | Syed Ahmad Khan
+03-29 | 1857 | Mangal Pandey, a sepoy of the 34th Bengal Native Infantry, attacked his officers at Barrackpore. | Mangal Pandey
+03-30 | 1919 | Troops fired on a crowd in Delhi during the first hartal against the Rowlatt Act. | Rowlatt Act
+03-31 | 1959 | The Dalai Lama crossed into India after fleeing Lhasa. | 14th Dalai Lama
+04-01 | 1935 | The Reserve Bank of India began operations, in Calcutta. | Reserve Bank of India
+04-02 | 1933 | K. S. Ranjitsinhji died: ruler of Nawanagar and one of the great batsmen of his age. | Ranjitsinhji
+04-03 | 1680 | Shivaji died at Raigad. | Shivaji
+04-04 | 1905 | An earthquake in the Kangra valley killed about 20,000 people. | 1905 Kangra earthquake
+04-05 | 1930 | After walking about 385 km in 24 days, Gandhi and his companions reached Dandi. | Salt March
+04-06 | 1930 | Gandhi picked up salt at Dandi and broke the law. People across India followed. | Salt March
+04-07 | 1920 | Ravi Shankar was born in Banaras. | Ravi Shankar
+04-08 | 1929 | Bhagat Singh and Batukeshwar Dutt threw bombs and leaflets in the Central Assembly in Delhi, then let themselves be arrested. | Bhagat Singh
+04-09 | 1893 | Rahul Sankrityayan was born in Azamgarh district. The traveller and scholar brought lost Buddhist manuscripts back from Tibet. | Rahul Sankrityayan
+04-10 | 1917 | Gandhi reached Bihar, at the urging of Raj Kumar Shukla, to look into the lives of indigo farmers. | Champaran Satyagraha
+04-11 | 1827 | Jyotirao Phule was born. His Gulamgiri compared caste in India with slavery in America. | Jyotirao Phule
+04-12 | 1801 | Ranjit Singh was proclaimed Maharaja of Punjab in Lahore. | Ranjit Singh
+04-13 | 1919 | General Dyer’s troops fired on an unarmed crowd in Jallianwala Bagh, Amritsar, killing hundreds. | Jallianwala Bagh massacre
+04-14 | 1891 | Bhimrao Ramji Ambedkar was born in Mhow. | B. R. Ambedkar
+04-15 | 1469 | Guru Nanak was born at Talwandi, now Nankana Sahib. | Guru Nanak
+04-16 | 1853 | India’s first passenger train ran from Bombay to Thane. | Rail transport in India
+04-17 | 1975 | Sarvepalli Radhakrishnan, philosopher and second President of India, died in Madras. | Sarvepalli Radhakrishnan
+04-18 | 1930 | Surya Sen’s group, with Kalpana Datta and Pritilata Waddedar among its members, raided the armouries at Chittagong. | Chittagong armoury raid
+04-19 | 1975 | Aryabhata, India’s first satellite, was launched from the Soviet Union. | Aryabhata (satellite)
+04-20 | 1970 | The Urdu poet and film lyricist Shakeel Badayuni died in Bombay. | Shakeel Badayuni
+04-21 | 1526 | Babur defeated Ibrahim Lodi at Panipat and founded Mughal rule in India. | First Battle of Panipat
+04-22 | 1921 | Subhas Chandra Bose resigned from the Indian Civil Service to join the national movement. | Subhas Chandra Bose
+04-23 | 1858 | Pandita Ramabai was born. A Sanskrit scholar, she wrote and worked for women’s education and for widows. | Pandita Ramabai
+04-24 | 1993 | The 73rd Amendment came into force, giving panchayats constitutional status and reserving a third of seats for women. | Panchayati raj in India
+04-25 | 1982 | Doordarshan began testing colour television. | Doordarshan
+04-26 | 1748 | The Mughal emperor Muhammad Shah, called Rangila, died in Delhi. | Muhammad Shah
+04-27 | 1526 | A week after Panipat, the Friday sermon in Delhi was read in Babur’s name. | Babur
+04-28 | 1740 | Peshwa Bajirao I died at Raverkhedi, on the Narmada. | Bajirao I
+04-29 | 1848 | Raja Ravi Varma was born at Kilimanoor. His prints put pictures of gods and heroines into ordinary homes. | Raja Ravi Varma
+04-30 | 1908 | Khudiram Bose and Prafulla Chaki threw a bomb at a carriage in Muzaffarpur, killing two British women by mistake. | Khudiram Bose
+05-01 | 1960 | Bombay State was divided into Maharashtra and Gujarat. | Maharashtra Day
+05-02 | 1921 | Satyajit Ray was born in Calcutta. | Satyajit Ray
+05-03 | 1913 | Raja Harishchandra, India’s first full-length feature film, was released in Bombay. | Raja Harishchandra
+05-04 | 1799 | Tipu Sultan was killed defending Srirangapatna against the Company. | Tipu Sultan
+05-05 | 1911 | Pritilata Waddedar, the Chittagong revolutionary, was born. | Pritilata Waddedar
+05-06 | 1922 | Shahu Maharaj of Kolhapur died. In 1902 he had reserved half the vacant posts in his state for backward classes. | Shahu of Kolhapur
+05-07 | 1861 | Rabindranath Tagore was born at Jorasanko in Calcutta. | Rabindranath Tagore
+05-08 | 1933 | Gandhi began a 21-day fast against untouchability. | Mahatma Gandhi
+05-09 | 1866 | Gopal Krishna Gokhale was born at Kotluk in Ratnagiri. | Gopal Krishna Gokhale
+05-10 | 1857 | Sepoys at Meerut rose in revolt and set out for Delhi. | Indian Rebellion of 1857
+05-11 | 1857 | The rebels from Meerut reached Delhi and turned to the old emperor, Bahadur Shah Zafar, as their leader. | Siege of Delhi
+05-12 | 1666 | Shivaji appeared at Aurangzeb’s court in Agra and protested at how he was received. He later escaped. | Shivaji
+05-13 | 1952 | The first elected Parliament of independent India met. | 1st Lok Sabha
+05-14 | 1657 | Sambhaji, son of Shivaji and Saibai, was born at Purandar fort. | Sambhaji
+05-15 | 1817 | Debendranath Tagore, who gave the Brahmo Samaj new life, was born in Calcutta. | Debendranath Tagore
+05-16 | 1975 | Sikkim became the 22nd state of the Indian Union. | Sikkim
+05-17 | 1540 | Sher Shah Suri defeated Humayun near Kannauj and drove him from India. | Battle of Kannauj
+05-18 | 1974 | India carried out its first nuclear test, at Pokhran. | Smiling Buddha
+05-19 | 1961 | Police shot dead 11 people at Silchar who were demanding official status for Bangla in Assam. | Bengali Language Movement (Barak Valley)
+05-20 | 1498 | Vasco da Gama reached the coast near Calicut, opening a sea route from Europe. | Vasco da Gama
+05-21 | 1991 | Former Prime Minister Rajiv Gandhi was assassinated at Sriperumbudur. | Assassination of Rajiv Gandhi
+05-22 | 1772 | Rammohun Roy was born at Radhanagar in Bengal. | Ram Mohan Roy
+05-23 | 1984 | Bachendri Pal became the first Indian woman to climb Everest. | Bachendri Pal
+05-24 | 1875 | Sir Syed Ahmad Khan’s school opened in Aligarh. It grew into Aligarh Muslim University. | Aligarh Muslim University
+05-25 | 1886 | Rash Behari Bose was born. He took part in the plot to bomb Lord Hardinge and later built support in Japan. | Rash Behari Bose
+05-27 | 1964 | Jawaharlal Nehru died in Delhi after almost 17 years as Prime Minister. | Jawaharlal Nehru
+05-28 | 1414 | Khizr Khan took Delhi, beginning the rule of the Sayyids. | Sayyid dynasty
+05-29 | 1658 | Aurangzeb defeated Dara Shikoh at Samugarh, near Agra. | Battle of Samugarh
+05-30 | 1826 | Udant Martand, the first newspaper in Hindi, was published in Calcutta. | Udant Martand
+05-31 | 1725 | Ahilyabai Holkar was born at Chondi. She ruled Malwa and paid for temples, wells and ghats across India. | Ahilyabai Holkar
+06-01 | 1874 | The East India Company was formally dissolved. | East India Company
+06-02 | 2014 | Telangana became a state. | Telangana
+06-03 | 1947 | Lord Mountbatten announced the plan to divide India. | Mountbatten Plan
+06-05 | 1974 | Jayaprakash Narayan called for “total revolution” at Patna’s Gandhi Maidan. | Bihar movement
+06-06 | 1674 | Shivaji was crowned Chhatrapati at Raigad. | Coronation of Shivaji
+06-07 | 1893 | Gandhi was thrown off a train at Pietermaritzburg for sitting in a first-class carriage. | Mahatma Gandhi
+06-08 | 1936 | The Indian State Broadcasting Service was renamed All India Radio. | All India Radio
+06-09 | 1900 | Birsa Munda, leader of the Munda Ulgulan, died in Ranchi jail. | Birsa Munda
+06-10 | 1246 | Nasiruddin Mahmud became Sultan of Delhi. Real power lay with Balban. | Nasiruddin Mahmud Shah
+06-11 | 1665 | Shivaji signed the Treaty of Purandar with Jai Singh and gave up 23 forts. | Treaty of Purandar (1665)
+06-12 | 1975 | The Allahabad High Court set aside Indira Gandhi’s election to Parliament. | State of Uttar Pradesh v. Raj Narain
+06-13 | 1290 | Jalaluddin Khalji became Sultan of Delhi. | Jalal-ud-din Khalji
+06-14 | 1947 | The All India Congress Committee met in Delhi to decide on the plan for Partition. It voted to accept. | Partition of India
+06-16 | 1925 | Chittaranjan Das, called Deshbandhu, died in Darjeeling. | Chittaranjan Das
+06-17 | 1631 | Mumtaz Mahal died at Burhanpur after giving birth to her fourteenth child. | Mumtaz Mahal
+06-18 | 1858 | Rani Lakshmibai of Jhansi was killed fighting the British near Gwalior. | Rani of Jhansi
+06-19 | 1981 | APPLE, India’s first experimental communication satellite, was launched. | Ariane Passenger Payload Experiment
+06-20 | 1756 | Siraj ud-Daulah captured Fort William. British accounts of the prisoners’ deaths became the story of the “Black Hole”, whose numbers historians dispute. | Black Hole of Calcutta
+06-21 | 1948 | C. Rajagopalachari became the last Governor-General of India, and the only Indian to hold the post. | C. Rajagopalachari
+06-22 | 1897 | The Chapekar brothers shot the plague commissioner W. C. Rand in Pune, after harsh house searches. | Chapekar brothers
+06-23 | 1757 | Robert Clive defeated Siraj ud-Daulah at Plassey, helped by the desertion of Mir Jafar. | Battle of Plassey
+06-24 | 1564 | Rani Durgavati of Gondwana died in battle against Akbar’s general Asaf Khan. | Durgavati
+06-25 | 1975 | A national Emergency was declared. Opposition leaders were arrested and the press was censored. | The Emergency (India)
+06-26 | 1539 | Sher Khan, later Sher Shah Suri, defeated Humayun at Chausa. | Battle of Chausa
+06-27 | 1839 | Maharaja Ranjit Singh died in Lahore. | Ranjit Singh
+06-28 | 1921 | P. V. Narasimha Rao, Prime Minister during the economic reforms of 1991, was born. | P. V. Narasimha Rao
+06-29 | 1893 | P. C. Mahalanobis, founder of the Indian Statistical Institute, was born in Calcutta. | Prasanta Chandra Mahalanobis
+06-30 | 1855 | Santhals gathered at Bhognadih under Sidhu and Kanhu and rose against moneylenders, zamindars and the Company. | Santhal rebellion
+07-01 | 1862 | The Calcutta High Court opened. | Calcutta High Court
+07-02 | 1972 | Indira Gandhi and Zulfikar Ali Bhutto signed the Simla Agreement. | Simla Agreement
+07-04 | 1943 | Subhas Chandra Bose took over the leadership of the Indian Independence League in Singapore. | Indian National Army
+07-05 | 1947 | The States Department was set up under Vallabhbhai Patel to bring the princely states into the Union. | Political integration of India
+07-06 | 1837 | R. G. Bhandarkar was born at Malvan. The Bhandarkar Oriental Research Institute in Pune carries his name. | R. G. Bhandarkar
+07-07 | 1896 | The Lumière brothers’ films were shown at Watson’s Hotel in Bombay, the first film show in India. | Cinema of India
+07-08 | 1497 | Vasco da Gama sailed from Lisbon in search of a sea route to India. | Vasco da Gama
+07-09 | 1875 | Brokers in Bombay formed the association that became the Bombay Stock Exchange. | BSE Limited
+07-10 | 1806 | Indian soldiers at Vellore mutinied over new dress rules, half a century before 1857. | Vellore mutiny
+07-12 | 1823 | The steamship Diana, built in India, was launched on the Hooghly near Calcutta. | Diana (1823)
+07-13 | 1660 | Baji Prabhu Deshpande held a mountain pass near Vishalgad so that Shivaji could escape. | Battle of Pavan Khind
+07-14 | 1636 | Shah Jahan appointed the young Aurangzeb viceroy of the Deccan. | Aurangzeb
+07-15 | 1926 | Bombay’s first motor bus service began. | Brihanmumbai Electric Supply and Transport
+07-16 | 1909 | Aruna Asaf Ali was born. She raised the Congress flag at Gowalia Tank when Quit India began. | Aruna Asaf Ali
+07-17 | 1489 | Sikandar Lodi became Sultan of Delhi. | Sikandar Khan Lodi
+07-18 | 1947 | The Indian Independence Act received royal assent. | Indian Independence Act 1947
+07-19 | 1969 | The government nationalised 14 major banks. | Bank nationalisation in India
+07-20 | 1965 | Batukeshwar Dutt, who threw the Assembly bombs with Bhagat Singh, died in Delhi. | Batukeshwar Dutt
+07-21 | 1883 | The Star Theatre opened in Calcutta. | Star Theatre, Kolkata
+07-22 | 1947 | The Constituent Assembly adopted the tricolour with the Ashoka Chakra as the national flag. | Flag of India
+07-23 | 1856 | Bal Gangadhar Tilak was born in Ratnagiri. | Bal Gangadhar Tilak
+07-24 | 1991 | Manmohan Singh presented the budget that opened up the Indian economy. | Economic liberalisation in India
+07-25 | 2007 | Pratibha Patil took office as India’s first woman President. | Pratibha Patil
+07-26 | 1999 | India declared the Kargil war over. | Kargil War
+07-27 | 2015 | A. P. J. Abdul Kalam, scientist and former President, died in Shillong while giving a lecture. | A. P. J. Abdul Kalam
+07-28 | 1972 | Charu Majumdar, the Naxalite leader, died in police custody in Calcutta. | Charu Majumdar
+07-29 | 1891 | Ishwar Chandra Vidyasagar died in Calcutta. | Ishwar Chandra Vidyasagar
+07-30 | 1886 | Muthulakshmi Reddy was born in Pudukkottai. A doctor and legislator, she fought to end the devadasi system. | Muthulakshmi Reddy
+07-31 | 1880 | Premchand was born at Lamhi, near Banaras. | Premchand
+08-01 | 1920 | The Non-Cooperation Movement was launched. Bal Gangadhar Tilak died the same day. | Non-cooperation movement (1919–1922)
+08-02 | 1858 | The Government of India Act moved power from the Company to the British Crown. | Government of India Act 1858
+08-03 | 1886 | The Hindi poet Maithili Sharan Gupt was born at Chirgaon, near Jhansi. | Maithili Sharan Gupt
+08-04 | 1956 | Apsara, Asia’s first nuclear reactor outside the Soviet Union, started up at Trombay. | Apsara
+08-05 | 1991 | Leila Seth became Chief Justice of Himachal Pradesh, the first woman to head a high court in India. | Leila Seth
+08-06 | 1925 | Surendranath Banerjea, an early leader of the national movement, died at Barrackpore. | Surendranath Banerjee
+08-07 | 1905 | A meeting at Calcutta’s Town Hall called for a boycott of British goods, launching the Swadeshi movement. | Swadeshi movement
+08-08 | 1942 | The Congress passed the Quit India resolution in Bombay. | Quit India Movement
+08-09 | 1925 | Revolutionaries stopped a train near Kakori and took government money. | Kakori conspiracy
+08-10 | 1860 | Vishnu Narayan Bhatkhande, who set out Hindustani music in modern form, was born in Bombay. | Vishnu Narayan Bhatkhande
+08-11 | 1908 | Khudiram Bose was hanged at Muzaffarpur, aged 18. | Khudiram Bose
+08-12 | 1765 | The Mughal emperor Shah Alam II gave the Company the diwani, the right to collect revenue in Bengal, Bihar and Orissa. | Treaty of Allahabad
+08-13 | 1795 | Ahilyabai Holkar died after ruling Malwa for almost three decades. | Ahilyabai Holkar
+08-14 | 1947 | Late at night, the Constituent Assembly heard Jawaharlal Nehru speak of a “tryst with destiny”. | Tryst with Destiny
+08-15 | 1947 | India became independent. | Independence Day (India)
+08-16 | 1946 | Direct Action Day was followed by days of killing in Calcutta in which thousands died. | Direct Action Day
+08-17 | 1947 | The Radcliffe Line was published, two days after independence. Millions learned which country they lived in. | Radcliffe Line
+08-18 | 1900 | Vijaya Lakshmi Pandit was born in Allahabad. She was the first woman president of the UN General Assembly. | Vijaya Lakshmi Pandit
+08-19 | 1757 | The Company’s first rupee was struck at the Calcutta mint. | India Government Mint, Kolkata
+08-20 | 1828 | Rammohun Roy’s Brahmo Sabha held its first meeting in Calcutta. | Brahmo Samaj
+08-21 | 1915 | The Urdu writer Ismat Chughtai was born in Badaun. | Ismat Chughtai
+08-22 | 1639 | The Company obtained the strip of coast on which it built Fort St George and Madras. | Chennai
+08-23 | 2023 | Chandrayaan-3 landed near the Moon’s south pole. | Chandrayaan-3
+08-24 | 1690 | Job Charnock set up a Company post at Sutanuti, one of the villages that became Calcutta. | Job Charnock
+08-25 | 1918 | B. P. Mandal was born. The commission he led recommended reservation for Other Backward Classes. | B. P. Mandal
+08-26 | 1303 | Alauddin Khalji captured Chittor after a siege of about eight months. | Siege of Chittorgarh (1303)
+08-27 | 1976 | The singer Mukesh died in Detroit during a concert tour. | Mukesh (singer)
+08-28 | 1896 | The Urdu poet Firaq Gorakhpuri was born in Gorakhpur. | Firaq Gorakhpuri
+08-29 | 1947 | The Constituent Assembly set up a drafting committee for the Constitution, chaired by B. R. Ambedkar. | Constituent Assembly of India
+08-30 | 1659 | Dara Shikoh, who had the Upanishads translated into Persian, was executed in Delhi on Aurangzeb’s orders. | Dara Shikoh
+08-31 | 1919 | Amrita Pritam was born in Gujranwala. Her poem to Waris Shah mourns the women of Partition. | Amrita Pritam
+09-01 | 1961 | The National Council of Educational Research and Training was set up. Its textbooks shaped how India learns history. | National Council of Educational Research and Training
+09-02 | 1946 | An interim government led by Jawaharlal Nehru took office. | Interim Government of India
+09-03 | 1939 | The Viceroy declared India at war with Germany without consulting Indian leaders. | India in World War II
+09-04 | 1825 | Dadabhai Naoroji was born. He argued that Britain was draining India’s wealth. | Dadabhai Naoroji
+09-05 | 1888 | Sarvepalli Radhakrishnan was born. His birthday is Teachers’ Day in India. | Teachers' Day (India)
+09-06 | 1657 | Shah Jahan fell ill, and his four sons began to fight for the throne. | Mughal war of succession (1657–1661)
+09-07 | 1933 | Ela Bhatt, founder of the Self Employed Women’s Association, was born in Ahmedabad. | Ela Bhatt
+09-08 | 1926 | The singer Bhupen Hazarika was born at Sadiya in Assam. | Bhupen Hazarika
+09-09 | 1915 | Bagha Jatin and four companions fought a police force near Balasore. He died of his wounds the next day. | Bagha Jatin
+09-10 | 1965 | Abdul Hamid of the Grenadiers was killed at Khem Karan after knocking out several tanks with a jeep-mounted gun. | Abdul Hamid (soldier)
+09-11 | 1906 | Indians in Johannesburg vowed to disobey a law forcing them to register. It was the start of satyagraha. | Satyagraha
+09-12 | 1897 | Twenty-one soldiers of the 36th Sikhs died defending the signal post at Saragarhi. | Battle of Saragarhi
+09-13 | 1929 | Jatindra Nath Das died in Lahore jail on the 63rd day of a hunger strike for prisoners’ rights. | Jatindra Nath Das
+09-14 | 1949 | The Constituent Assembly adopted Hindi in the Devanagari script as an official language of the Union. | Hindi Day
+09-15 | 1959 | Television began in India with an experimental broadcast from Delhi. | Doordarshan
+09-16 | 1916 | M. S. Subbulakshmi was born in Madurai. | M. S. Subbulakshmi
+09-17 | 1879 | E. V. Ramasamy, known as Periyar, was born in Erode. He founded the Self-Respect Movement. | Periyar
+09-18 | 1949 | The Constituent Assembly settled the country’s name: “India, that is Bharat”. | Names for India
+09-19 | 1960 | India and Pakistan signed the Indus Waters Treaty in Karachi. | Indus Waters Treaty
+09-20 | 1857 | British forces retook Delhi. Looting and killing followed, and much of the city was emptied. | Siege of Delhi
+09-21 | 1743 | Sawai Jai Singh II, founder of Jaipur and builder of the Jantar Mantars, died. | Jai Singh II
+09-22 | 1539 | Guru Nanak died at Kartarpur. | Guru Nanak
+09-23 | 1803 | Arthur Wellesley, later Duke of Wellington, defeated the Marathas at Assaye. | Battle of Assaye
+09-24 | 1932 | The Poona Pact gave the Depressed Classes reserved seats in place of separate electorates. Ambedkar signed while Gandhi was fasting. | Poona Pact
+09-25 | 1920 | Satish Dhawan, who led India’s space programme through its early launches, was born in Srinagar. | Satish Dhawan
+09-26 | 1820 | Ishwar Chandra Vidyasagar was born at Birsingha in Bengal. | Ishwar Chandra Vidyasagar
+09-27 | 1833 | Rammohun Roy died in Bristol. | Ram Mohan Roy
+09-28 | 1837 | Bahadur Shah Zafar, poet and last Mughal emperor, came to the throne. | Bahadur Shah Zafar
+09-29 | 1942 | Matangini Hazra, aged 72, was shot dead at Tamluk while leading a Quit India march. | Matangini Hazra
+09-30 | 1993 | An earthquake struck Latur in Maharashtra, killing almost 10,000 people. | 1993 Latur earthquake
+10-01 | 1854 | Postage stamps for use all over India went on sale. | Postage stamps and postal history of India
+10-02 | 1869 | Mohandas Karamchand Gandhi was born in Porbandar. | Mahatma Gandhi
+10-03 | 1670 | Shivaji raided the port of Surat for the second time. | Battle of Surat
+10-04 | 1884 | Ramchandra Shukla, who wrote a landmark history of Hindi literature, was born in Basti district. | Ramchandra Shukla
+10-05 | 1864 | A cyclone struck Calcutta, killing about 60,000 people. | 1864 Calcutta cyclone
+10-06 | 1860 | The Indian Penal Code was enacted. It stayed in force until 2024. | Indian Penal Code
+10-07 | 1708 | Guru Gobind Singh died at Nanded. | Guru Gobind Singh
+10-08 | 1932 | The Indian Air Force was established. | Indian Air Force
+10-09 | 1877 | Gopabandhu Das, writer and reformer, was born near Puri. | Gopabandhu Das
+10-10 | 1906 | R. K. Narayan, creator of Malgudi, was born in Madras. | R. K. Narayan
+10-11 | 1902 | Jayaprakash Narayan was born at Sitabdiara. | Jayaprakash Narayan
+10-12 | 1967 | Ram Manohar Lohia, socialist thinker and parliamentarian, died in Delhi. | Ram Manohar Lohia
+10-13 | 1911 | Sister Nivedita, teacher and writer, died in Darjeeling. | Sister Nivedita
+10-14 | 1956 | B. R. Ambedkar became a Buddhist in Nagpur, along with several hundred thousand followers. | Dalit Buddhist movement
+10-15 | 1542 | Akbar was born at Umarkot in Sindh while his parents were fleeing Sher Shah. | Akbar
+10-16 | 1905 | The partition of Bengal took effect. People tied rakhis on each other in protest. | Partition of Bengal (1905)
+10-17 | 1920 | M. N. Roy and others formed a Communist Party of India in Tashkent. | Communist Party of India
+10-19 | 1983 | Subrahmanyan Chandrasekhar was named a winner of the Nobel Prize in Physics for his work on stars. | Subrahmanyan Chandrasekhar
+10-20 | 1962 | Chinese forces attacked in Ladakh and the north-east, beginning the war of 1962. | Sino-Indian War
+10-21 | 1943 | Subhas Chandra Bose announced the Provisional Government of Free India in Singapore. | Azad Hind
+10-22 | 1764 | The Company defeated Mir Qasim, Shuja ud-Daula and Shah Alam II at Buxar. | Battle of Buxar
+10-23 | 1824 | Rani Chennamma of Kittur fought off a Company attack on her fort. | Kittur Chennamma
+10-24 | 1984 | India’s first metro line opened, in Calcutta. | Kolkata Metro
+10-25 | 1951 | Voting began in India’s first general election, held over almost four months. | 1951–52 Indian general election
+10-26 | 1947 | Maharaja Hari Singh signed the accession of Jammu and Kashmir to India. | Instrument of Accession (Jammu and Kashmir)
+10-27 | 1605 | Akbar died in Agra after a reign of almost fifty years. | Akbar
+10-28 | 1627 | Jahangir died on the road from Kashmir to Lahore. | Jahangir
+10-29 | 1999 | A super cyclone struck Odisha, killing almost 10,000 people. | 1999 Odisha cyclone
+10-30 | 1928 | Police beat protesters marching against the Simon Commission in Lahore. Lala Lajpat Rai was badly injured. | Lala Lajpat Rai
+10-31 | 1875 | Vallabhbhai Patel was born in Nadiad. | Vallabhbhai Patel
+11-01 | 1956 | India’s states were redrawn, largely along lines of language. | States Reorganisation Act, 1956
+11-02 | 1834 | The ship Atlas brought 36 indentured labourers from Calcutta to Mauritius. Hundreds of thousands followed. | Indian indenture system
+11-03 | 1618 | Aurangzeb was born at Dahod in Gujarat. | Aurangzeb
+11-04 | 1929 | Shakuntala Devi, known as the human computer, was born in Bangalore. | Shakuntala Devi
+11-05 | 1556 | Akbar’s army, led by Bairam Khan, defeated Hemu at Panipat. | Second Battle of Panipat
+11-06 | 1913 | Gandhi led more than 2,000 Indian miners and their families into the Transvaal to protest unjust laws. | Mahatma Gandhi
+11-07 | 1862 | Bahadur Shah Zafar died in exile in Rangoon. | Bahadur Shah Zafar
+11-08 | 2016 | The government withdrew 500 and 1,000 rupee notes from use. | 2016 Indian banknote demonetisation
+11-09 | 1947 | Indian forces took over the administration of Junagadh. | Annexation of Junagadh
+11-10 | 1659 | Shivaji killed the Bijapur general Afzal Khan at Pratapgad. | Battle of Pratapgarh
+11-11 | 1888 | Maulana Abul Kalam Azad was born in Mecca. As India’s first education minister, he built up its universities. | Abul Kalam Azad
+11-12 | 1930 | The first Round Table Conference opened in London, without the Congress. | Round Table Conferences (India)
+11-13 | 1917 | The Hindi poet Gajanan Madhav Muktibodh was born at Sheopur. | Gajanan Madhav Muktibodh
+11-14 | 1889 | Jawaharlal Nehru was born in Allahabad. He wrote The Discovery of India in prison. | Jawaharlal Nehru
+11-15 | 1875 | Birsa Munda was born at Ulihatu. | Birsa Munda
+11-16 | 1915 | Kartar Singh Sarabha of the Ghadar movement was hanged in Lahore, aged 19. | Kartar Singh Sarabha
+11-17 | 1928 | Lala Lajpat Rai died in Lahore, weeks after being beaten at a protest. | Lala Lajpat Rai
+11-18 | 1727 | Sawai Jai Singh II founded Jaipur. Vidyadhar Bhattacharya helped plan the city. | Jaipur
+11-19 | 1917 | Indira Gandhi was born in Allahabad. | Indira Gandhi
+11-20 | 1984 | The poet Faiz Ahmad Faiz died in Lahore. | Faiz Ahmad Faiz
+11-21 | 1963 | A small rocket launched from Thumba, near Trivandrum, began India’s space programme. | Thumba Equatorial Rocket Launching Station
+11-22 | 1830 | Jhalkaribai, the Dalit woman soldier remembered for fighting in Rani Lakshmibai’s place, was born near Jhansi. | Jhalkaribai
+11-23 | 1930 | The singer Geeta Dutt was born in Faridpur, now in Bangladesh. | Geeta Dutt
+11-24 | 1675 | The execution of Guru Tegh Bahadur in Delhi, on Aurangzeb’s orders, is remembered today. | Guru Tegh Bahadur
+11-25 | 1949 | Ambedkar warned the Constituent Assembly that political democracy could not last without social democracy. | Constituent Assembly of India
+11-26 | 1949 | The Constituent Assembly adopted the Constitution. | Constitution Day (India)
+11-27 | 1907 | The Hindi poet Harivansh Rai Bachchan was born. | Harivansh Rai Bachchan
+11-28 | 1890 | Jyotirao Phule died in Pune. | Jyotirao Phule
+11-29 | 1759 | The Mughal emperor Alamgir II was murdered in Delhi on the orders of his minister. | Alamgir II
+11-30 | 1858 | Jagadish Chandra Bose, pioneer of radio waves and plant science, was born. | Jagadish Chandra Bose
+12-01 | 1963 | Nagaland became a state. | Nagaland
+12-02 | 1911 | George V landed in Bombay, the first reigning British monarch to visit India. The Gateway of India marks the spot. | Gateway of India
+12-03 | 1984 | Gas leaking from the Union Carbide plant in Bhopal killed thousands of sleeping people. | Bhopal disaster
+12-04 | 1829 | Lord William Bentinck banned sati in Bengal. | Bengal Sati Regulation, 1829
+12-05 | 1950 | Sri Aurobindo, once a revolutionary editor and later a philosopher, died in Pondicherry. | Sri Aurobindo
+12-06 | 1956 | B. R. Ambedkar died in Delhi. | B. R. Ambedkar
+12-07 | 1856 | The first widow remarriage under the new law took place in Calcutta, arranged by Ishwar Chandra Vidyasagar. | Hindu Widows' Remarriage Act, 1856
+12-08 | 1900 | The dancer Uday Shankar was born in Udaipur. | Uday Shankar
+12-09 | 1946 | The Constituent Assembly met for the first time, in Delhi. | Constituent Assembly of India
+12-10 | 1870 | The historian Jadunath Sarkar was born. He wrote the great early studies of Aurangzeb and the fall of the Mughal empire. | Jadunath Sarkar
+12-11 | 1882 | The Tamil poet Subramania Bharati was born at Ettayapuram. | Subramania Bharati
+12-12 | 1911 | At the Delhi Durbar, George V announced that the capital would move from Calcutta to Delhi. | Delhi Durbar
+12-13 | 2001 | Gunmen attacked the Parliament building in Delhi. | 2001 Indian Parliament attack
+12-14 | 1966 | The lyricist Shailendra, who wrote for Shree 420 and Guide, died in Bombay. | Shailendra (lyricist)
+12-15 | 1950 | Vallabhbhai Patel died in Bombay. | Vallabhbhai Patel
+12-16 | 1971 | Pakistan’s forces surrendered in Dhaka, and Bangladesh was free. | Bangladesh Liberation War
+12-17 | 1645 | Nur Jahan died in Lahore. As Jahangir’s empress she had run much of the empire, and coins were struck in her name. | Nur Jahan
+12-18 | 1398 | Timur entered Delhi after defeating Sultan Mahmud Tughlaq the day before. His army sacked the city. | Timur's invasion of India
+12-19 | 1927 | Ram Prasad Bismil, Ashfaqulla Khan and Roshan Singh were hanged for the Kakori train robbery. | Kakori conspiracy
+12-20 | 1942 | Japanese aircraft bombed Calcutta for the first time. | Bombing of Calcutta
+12-21 | 1909 | Anant Laxman Kanhere shot the Nashik collector A. M. T. Jackson in a theatre. | Anant Laxman Kanhere
+12-22 | 1887 | The mathematician Srinivasa Ramanujan was born in Erode. | Srinivasa Ramanujan
+12-23 | 1912 | A bomb was thrown at the Viceroy, Lord Hardinge, as he rode into Delhi through Chandni Chowk. | Delhi conspiracy case
+12-24 | 1924 | Mohammed Rafi was born at Kotla Sultan Singh in Punjab. | Mohammed Rafi
+12-25 | 1861 | Madan Mohan Malaviya was born in Allahabad. He founded Banaras Hindu University. | Madan Mohan Malaviya
+12-26 | 1530 | Babur died in Agra. He was later buried in Kabul, in a garden he had loved. | Babur
+12-27 | 1911 | Jana Gana Mana was sung in public for the first time, at the Calcutta session of the Congress. | Jana Gana Mana
+12-28 | 1885 | The Indian National Congress held its first session in Bombay, with 72 delegates. | Indian National Congress
+12-29 | 1930 | Muhammad Iqbal, speaking in Allahabad, called for a self-governing Muslim state in north-west India. | Allahabad Address
+12-30 | 1906 | The All-India Muslim League was founded in Dhaka. | All-India Muslim League
+12-31 | 1600 | Elizabeth I granted a charter to the merchants who became the East India Company. | East India Company
